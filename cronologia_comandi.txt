@@ -1,0 +1,19 @@
+mkdir giunberto
+cd giunberto
+git init
+git remote add origin git@github.com:spigolo420/giunberto.git
+git branch -M mario
+git add bart.txt
+git commit -m "ho toccato bart"
+vim bart.txt
+git add bart.txt
+git commit -m "non guardate il file"
+git push -U origin mario
+vim README.md
+git add README.md
+git commit -m "aggiunto readme"
+git push -u origin mario
+vim cronologia_comandi.txt
+git add cronologia_comandi.txt
+git commit -m "crono"
+git push -u origin mario
